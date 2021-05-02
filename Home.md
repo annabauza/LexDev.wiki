@@ -1,1 +1,1 @@
-Welcome to the LexDev wiki!
+https://raw.githubusercontent.com/wiki/annabauza/LexDev/AZ-900.md
